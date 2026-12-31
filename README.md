@@ -11,3 +11,4 @@ Ce dépôt contient seulement les questions et l'interface. La progression, les 
 
 - Provinces, routes, villes et limes : Digital Atlas of the Roman Empire, Johan Åhlfeldt, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Données simplifiées et découpées par date.
 - Côtes, lacs et fleuves : Natural Earth, domaine public.
+- Cartes des villes : plans anciens et cartes d'historiens de Wikimedia Commons, recadrés. L'auteur, la date et la licence de chacun figurent dans l'application, sous la carte.
